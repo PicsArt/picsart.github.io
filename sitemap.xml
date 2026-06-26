@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Root sitemap index for picsart.github.io.
+  This file only references the per-project sitemaps GitHub Pages serves under
+  each project subpath. Add a new <sitemap> entry whenever another PicsArt repo
+  publishes its own sitemap.xml via GitHub Pages.
+-->
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://picsart.github.io/picsart-mcp-cli-docs/sitemap.xml</loc>
+    <lastmod>2026-06-26</lastmod>
+  </sitemap>
+</sitemapindex>
