@@ -1,0 +1,15 @@
+# Picsart on GitHub Pages
+
+> Root index of Picsart's developer documentation published on GitHub Pages (https://picsart.github.io). The primary content is the gen-ai CLI, MCP server, and Skills documentation — driving Picsart's AI catalog (165 models from 31 providers, across image, video, and audio) from the terminal or any AI agent.
+
+This file is the host-root LLM index. Each documentation project published here also exposes its own, more detailed `llms.txt`. Agents should follow the project links below for the full navigation map.
+
+## Documentation
+- [AI CLI & MCP docs](https://picsart.github.io/picsart-mcp-cli-docs/): gen-ai CLI, MCP server, and Skills — install, authenticate, generate
+- [AI CLI & MCP — llms.txt](https://picsart.github.io/picsart-mcp-cli-docs/llms.txt): detailed agent navigation map for the docs site
+- [Model Catalog](https://picsart.github.io/picsart-mcp-cli-docs/reference/catalog): every supported model, searchable and filterable
+- [Providers](https://picsart.github.io/picsart-mcp-cli-docs/reference/providers/): per-provider model reference
+
+## Optional
+- [AI Playground app](https://picsart.com/ai-playground/): point-and-click web UI for the same catalog
+- [sitemap.xml](https://picsart.github.io/sitemap.xml): root sitemap index for crawlers
